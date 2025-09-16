@@ -1,6 +1,6 @@
-# **Next.js and TypeScript KREA UI Clone by Justphemi with Dark and Light Mode Toggle**
+# **Next.js and TypeScript KREA UI Clone by Justphemi with Dark and Light Mode Toggle (Not responsive)**
 
-A nearly pixel perfect clone of the KREA UI built with Next.js and TypeScript. This project features a dark and light theme toggle functionality. It is purely a UI clone, aside from the theme toggle, no other functionality is implemented.
+A nearly pixel perfect clone of the KREA UI built with Next.js and TypeScript. This project features a dark and light theme toggle functionality. It is purely a UI clone, aside from the theme toggle, no other functionality is implemented. It is also not responsive yet, so make sure to view on a desktop only.
 
 ## Light Theme Preview
 <a href="https://ibb.co/fV3JL29w"><img src="https://i.ibb.co/KctnSXDv/Screenshot-2025-09-16-at-4-16-35-PM.png" alt="KREA UI Clone - Light Theme" border="0"></a>
